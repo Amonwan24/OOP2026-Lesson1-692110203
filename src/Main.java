@@ -7,4 +7,9 @@ public class Main {
     //       P002 Pen      15.0, stock 50
     //       P003 Bag     250.0, stock 2
     //  3. Print the book's printInfo(), then P001's printInfo(), then the shop's printSummary()
+    public static void main(String[] args) {
+        Book b = new Book("978-0001", "Java Basics", "Suda", 2024);
+        b.printInfo();
+    }
 }
+
